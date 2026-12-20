@@ -1,0 +1,49 @@
+model,group,mAP50
+trained C1_yolov8s_640,all,0.8125804903314306
+trained C1_yolov8s_640,size: L,0.9553307474961232
+trained C1_yolov8s_640,size: M,0.9385162704955105
+trained C1_yolov8s_640,size: S,0.8714062410257375
+trained C1_yolov8s_640,size: XL,0.9659805981526729
+trained C1_yolov8s_640,size: XS,0.8025658484576875
+trained C1_yolov8s_640,weather: cloud,0.9288123969321399
+trained C1_yolov8s_640,weather: foggy,0.8391076057463631
+trained C1_yolov8s_640,weather: night,0.7764132034420648
+trained C1_yolov8s_640,weather: rain,0.4597344035027228
+trained C1_yolov8s_640,weather: snow,0.7989953608720062
+trained C1_yolov8s_640,weather: sunny,0.9367448836130904
+trained C8_yolov8s_1024_blur,all,0.8495987766703913
+trained C8_yolov8s_1024_blur,size: L,0.9526615297582977
+trained C8_yolov8s_1024_blur,size: M,0.953612263405029
+trained C8_yolov8s_1024_blur,size: S,0.920939128549242
+trained C8_yolov8s_1024_blur,size: XL,0.9599063964915814
+trained C8_yolov8s_1024_blur,size: XS,0.8377582690654107
+trained C8_yolov8s_1024_blur,weather: cloud,0.9415956762408783
+trained C8_yolov8s_1024_blur,weather: foggy,0.8657754805276271
+trained C8_yolov8s_1024_blur,weather: night,0.8315317074357601
+trained C8_yolov8s_1024_blur,weather: rain,0.6000740574818327
+trained C8_yolov8s_1024_blur,weather: snow,0.8703632405264485
+trained C8_yolov8s_1024_blur,weather: sunny,0.9550306660449609
+zero-shot R1_yolov8s_640,all,0.4014268205015794
+zero-shot R1_yolov8s_640,size: L,0.6080600798930951
+zero-shot R1_yolov8s_640,size: M,0.6251121089977573
+zero-shot R1_yolov8s_640,size: S,0.4090013485481796
+zero-shot R1_yolov8s_640,size: XL,0.6621006111810455
+zero-shot R1_yolov8s_640,size: XS,0.2618109499759025
+zero-shot R1_yolov8s_640,weather: cloud,0.577090516091568
+zero-shot R1_yolov8s_640,weather: foggy,0.6745873306999022
+zero-shot R1_yolov8s_640,weather: night,0.29141371429083734
+zero-shot R1_yolov8s_640,weather: rain,0.1188778140569391
+zero-shot R1_yolov8s_640,weather: snow,0.5308363530124445
+zero-shot R1_yolov8s_640,weather: sunny,0.5889432054523994
+zero-shot R8_yolov8s_1024_blur,all,0.5151317104802676
+zero-shot R8_yolov8s_1024_blur,size: L,0.6336474369018937
+zero-shot R8_yolov8s_1024_blur,size: M,0.6852564744963163
+zero-shot R8_yolov8s_1024_blur,size: S,0.4943456098173611
+zero-shot R8_yolov8s_1024_blur,size: XL,0.6562854151342684
+zero-shot R8_yolov8s_1024_blur,size: XS,0.4577139079041869
+zero-shot R8_yolov8s_1024_blur,weather: cloud,0.7318758021422737
+zero-shot R8_yolov8s_1024_blur,weather: foggy,0.6808866929244064
+zero-shot R8_yolov8s_1024_blur,weather: night,0.3686851050940518
+zero-shot R8_yolov8s_1024_blur,weather: rain,0.20795125291965375
+zero-shot R8_yolov8s_1024_blur,weather: snow,0.8286710006016726
+zero-shot R8_yolov8s_1024_blur,weather: sunny,0.6194261651667342

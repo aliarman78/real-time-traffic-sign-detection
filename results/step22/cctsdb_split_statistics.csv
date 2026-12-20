@@ -1,0 +1,4 @@
+split,images,prohibitory,warning,mandatory
+train,14720,12482,4144,7496
+val,1636,1394,454,868
+test,1500,2177,333,718

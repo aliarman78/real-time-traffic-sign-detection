@@ -1,0 +1,37 @@
+path: /content/TT100K_45class
+train: images/train
+val: images/val
+names:
+  0: i2
+  1: i4
+  2: i5
+  3: il60
+  4: il80
+  5: io
+  6: ip
+  7: p10
+  8: p11
+  9: p12
+  10: p23
+  11: p26
+  12: p3
+  13: p5
+  14: pg
+  15: ph4.5
+  16: pl100
+  17: pl120
+  18: pl30
+  19: pl40
+  20: pl5
+  21: pl50
+  22: pl60
+  23: pl70
+  24: pl80
+  25: pm20
+  26: pn
+  27: pne
+  28: po
+  29: pr40
+  30: w55
+  31: w57
+  32: w59

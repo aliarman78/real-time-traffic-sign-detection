@@ -1,0 +1,6 @@
+image,signs,small,base_correct,base_wrong,base_missed,base_fa,y11_correct,y11_wrong,y11_missed,y11_fa,final_correct,final_wrong,final_missed,final_fa,speed,gain,kind
+4918,9,3,9,0,0,0,9,0,0,0,9,0,0,0,True,0,easy
+50739,6,0,0,2,4,0,1,2,3,1,5,0,1,0,True,5,hard
+15332,6,5,1,1,4,0,3,0,3,0,5,0,1,0,False,4,hard
+36342,4,3,0,0,4,0,2,1,1,0,4,0,0,0,True,4,hard
+48010,9,9,2,1,6,0,4,1,4,1,6,0,3,0,True,4,hard
